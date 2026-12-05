@@ -1,0 +1,9 @@
+# Dependencias del proyecto ECOBICI (Python >= 3.10)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.9          # scipy.optimize.milp (HiGHS) y scipy.linalg.expm
+matplotlib>=3.7
+requests>=2.28      # opcional: consulta del feed GBFS si no hay copia local
+jupyter             # notebook + nbconvert (necesario para ejecutar_todo.py)
+# Nota: la caché de E6 (V8) se generó con las versiones registradas en e6_precalculado_V8/PARAMETROS_E6_V8.json.
+# Otra versión de numpy/scipy puede cambiar resultados; la celda 4.2-bis lo advierte.
