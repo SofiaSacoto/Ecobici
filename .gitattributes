@@ -1,0 +1,2 @@
+# Los CSV de viajes pesan 90-95 MB: se recomiendan con Git LFS (git lfs install; git lfs track "archivos_de_estudio/2026-*.csv")
+archivos_de_estudio/2026-*.csv filter=lfs diff=lfs merge=lfs -text

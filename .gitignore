@@ -1,0 +1,9 @@
+# Cachés y salidas generadas al ejecutar (se recrean solas)
+cache_ecobici_*/
+cache_analisis_*/
+cache_datos/
+salidas_final_*/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
