@@ -1,0 +1,253 @@
+{
+ "origen": "MODELO_DE_COLAS_V8_FaseE.ipynb, ejecución MODO=final (cache_ecobici_final.zip, sha256 7daf614a…)",
+ "parametros": {
+  "CODE_VER": "V8.1",
+  "HUELLA_DATOS": "b3a011b279",
+  "PAR_E6": {
+   "BETA": "1.0",
+   "CAP_CAMION": "20",
+   "CAP_CORRAL": "20",
+   "CONF_DISP": "0.8",
+   "C_KM": "12.0",
+   "C_MANEJO_BICI": "2.0",
+   "C_PERS_H": "90.0",
+   "GAMMA": "0.5",
+   "H_PLAN_H": "1.0",
+   "KMAX_VIAJES": "3",
+   "LIMITE_S": "10.0",
+   "N_CAM": "2",
+   "PERS_CAM": "2",
+   "STOCK_CORRAL0": "10",
+   "TURNO": "(5.0, 24.0)",
+   "T_BICI_MIN": "0.25",
+   "T_FIJO_VIAJE_MIN": "8.0",
+   "W_DEV": "1.0",
+   "W_RET": "1.0"
+  },
+  "PAR_C": {
+   "CAP_BRIGADA": "20",
+   "CV_EST": "0.1",
+   "CV_TRAFICO": "0.2",
+   "DT_DEC_MIN": "15.0",
+   "FACTOR_DEMANDA": "(1.0, 1.3)",
+   "FRAC_OBJ": "0.5",
+   "H_PROG": "2.0",
+   "INIT_ESC": "{'bajo': (0.1, 0.3), 'medio': (0.35, 0.65), 'alto': (0.7, 0.9)}",
+   "MIN_LOTE": "3",
+   "N_BRIG_PROP": "3",
+   "PASOS_E4": "3",
+   "PASOS_OBJ": "4",
+   "PICOS": "[(7, 10), (17, 20)]",
+   "SEED": "2026",
+   "STAFF_BRIGADA": "2",
+   "TH_E4": "0.5",
+   "T_FIN": "24.0",
+   "UMBRAL": "2",
+   "UMBRAL_PICO": "4"
+  }
+ },
+ "semilla_base": 2026,
+ "regla_semilla": "simulador con rng (SEED, día); día = índice 0–99 (Fases C/D), 5000–5029 (piloto), 100000+ (selección E.2), 200000+ (validación E.2), 300000+ (estrés E.2)",
+ "PAR_E6": {
+  "ALFA": "60.0",
+  "BETA": "1.0",
+  "GAMMA": "0.5",
+  "W_RET": "1.0",
+  "W_DEV": "1.0",
+  "H_PLAN_H": "1.0",
+  "CONF_DISP": "0.8",
+  "KMAX_VIAJES": "3",
+  "N_CAM": "2",
+  "CAP_CAMION": "20",
+  "T_FIJO_VIAJE_MIN": "8.0",
+  "T_BICI_MIN": "0.25",
+  "C_KM": "12.0",
+  "C_PERS_H": "90.0",
+  "PERS_CAM": "2",
+  "C_MANEJO_BICI": "2.0",
+  "CAP_CORRAL": "20",
+  "STOCK_CORRAL0": "10",
+  "TURNO": "(5.0, 24.0)",
+  "LIMITE_S": "10.0"
+ },
+ "PAR_C": {
+  "N_DIAS": "100",
+  "N_DIAS_ESC": "40",
+  "N_DIAS_SENS": "30",
+  "SEED": "2026",
+  "DT_DEC_MIN": "15.0",
+  "INIT_ESC": "{'bajo': (0.1, 0.3), 'medio': (0.35, 0.65), 'alto': (0.7, 0.9)}",
+  "FACTOR_DEMANDA": "(1.0, 1.3)",
+  "CV_EST": "0.1",
+  "CV_TRAFICO": "0.2",
+  "PICOS": "[(7, 10), (17, 20)]",
+  "CAP_BRIGADA": "20",
+  "STAFF_BRIGADA": "2",
+  "UMBRAL": "2",
+  "UMBRAL_PICO": "4",
+  "FRAC_OBJ": "0.5",
+  "MIN_LOTE": "3",
+  "TH_E4": "0.5",
+  "PASOS_E4": "3",
+  "PASOS_OBJ": "4",
+  "N_BRIG_PROP": "3",
+  "T_FIN": "24.0",
+  "H_PROG": "2.0"
+ },
+ "n_simulaciones": 1036,
+ "etapas": [
+  {
+   "etapa": "C.3 principal E0–E6",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 100,
+   "dia_min": 0,
+   "dia_max": 99,
+   "n_dias": 100
+  },
+  {
+   "etapa": "C.5 demanda ×1.0",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 demanda ×1.15",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 demanda ×1.3",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 demanda ×1.5",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 flota 1 camionetas",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 flota 4 camionetas",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.5 inventario inicial alto",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 40,
+   "dia_min": 0,
+   "dia_max": 39,
+   "n_dias": 40
+  },
+  {
+   "etapa": "C.5 inventario inicial bajo",
+   "estrategias": "E6",
+   "alfas": "[60.0]",
+   "n_sim": 40,
+   "dia_min": 0,
+   "dia_max": 39,
+   "n_dias": 40
+  },
+  {
+   "etapa": "C.6 E6 α=240",
+   "estrategias": "E6",
+   "alfas": "[240.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.6 E6 α=3000",
+   "estrategias": "E6",
+   "alfas": "[3000.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "C.6 E6 α=960",
+   "estrategias": "E6",
+   "alfas": "[960.0]",
+   "n_sim": 30,
+   "dia_min": 0,
+   "dia_max": 29,
+   "n_dias": 30
+  },
+  {
+   "etapa": "D.1 nueve estrategias",
+   "estrategias": "E6B, E6b",
+   "alfas": "[240.0]",
+   "n_sim": 170,
+   "dia_min": 0,
+   "dia_max": 99,
+   "n_dias": 100
+  },
+  {
+   "etapa": "E.2 robustez: demanda alta (×1.3 fija)",
+   "estrategias": "E6B_a240, E6B_a60, E6_a240, E6_a60",
+   "alfas": "[60.0, 240.0]",
+   "n_sim": 32,
+   "dia_min": 300000,
+   "dia_max": 300007,
+   "n_dias": 8
+  },
+  {
+   "etapa": "E.2 robustez: inventario inicial bajo",
+   "estrategias": "E6B_a240, E6B_a60, E6_a240, E6_a60",
+   "alfas": "[60.0, 240.0]",
+   "n_sim": 32,
+   "dia_min": 300000,
+   "dia_max": 300007,
+   "n_dias": 8
+  },
+  {
+   "etapa": "E.2 selección de α",
+   "estrategias": "E6B_a120, E6B_a240, E6B_a480, E6B_a60, E6_a120, E6_a240, E6_a480, E6_a60",
+   "alfas": "[60.0, 120.0, 240.0, 480.0]",
+   "n_sim": 192,
+   "dia_min": 100000,
+   "dia_max": 100023,
+   "n_dias": 24
+  },
+  {
+   "etapa": "E.2 validación",
+   "estrategias": "E6B_a240, E6B_a60, E6_a240, E6_a60",
+   "alfas": "[60.0, 240.0]",
+   "n_sim": 160,
+   "dia_min": 200000,
+   "dia_max": 200039,
+   "n_dias": 40
+  }
+ ]
+}
